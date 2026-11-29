@@ -9,6 +9,13 @@
       "url": "https://f1.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.14.1",
+          "date": "2026-11-29",
+          "notes": [
+            "Race replay: the commentary now speaks each overtake and pit stop as it happens on the circuit; in busy moments (a safety car with half the field pitting) it skips what it can no longer say in time instead of announcing a pass a lap late"
+          ]
+        },
+        {
           "version": "1.14.0",
           "date": "2026-11-29",
           "notes": [
