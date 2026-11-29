@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "apps": [
     {
       "id": "f1",
@@ -8,6 +8,13 @@
       "color": "#00d7b6",
       "url": "https://f1.aguywithascarf.com/",
       "releases": [
+        {
+          "version": "1.14.0",
+          "date": "2026-11-29",
+          "notes": [
+            "Race replay adds the Qatar GP: Antonelli's win ahead of Russell and Piastri, with 23 team radio clips and the commentary; it opens on the newest race"
+          ]
+        },
         {
           "version": "1.13.2",
           "date": "2026-11-22",
