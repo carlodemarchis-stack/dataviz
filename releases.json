@@ -400,6 +400,13 @@
       "url": "https://top5.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.80.8",
+          "date": "2026-11-30",
+          "notes": [
+            "Goals view (team and player cards): saved shots (○) now appear in the goal too, where the keeper stopped them, and every saved shot is hoverable like a goal, in the goal and on the pitch: the shooter, minute, xG, distance and the keeper who saved it, lit in both drawings; a click opens the match"
+          ]
+        },
+        {
           "version": "1.80.7",
           "date": "2026-11-30",
           "notes": [
