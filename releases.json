@@ -400,6 +400,13 @@
       "url": "https://top5.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.80.9",
+          "date": "2026-11-30",
+          "notes": [
+            "Player Goals view: a new Shots bar, his shots only, split into goals, saved, off target and blocked. Each part is a filter: click saved and the goal and the pitch keep only his saved shots; it combines with the other bars (open play + saved). Filtered-out goals on a player's card are now hidden, no longer faded"
+          ]
+        },
+        {
           "version": "1.80.8",
           "date": "2026-11-30",
           "notes": [
