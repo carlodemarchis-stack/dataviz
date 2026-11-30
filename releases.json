@@ -400,6 +400,13 @@
       "url": "https://top5.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.80.12",
+          "date": "2026-11-30",
+          "notes": [
+            "Player Goals view: the big number is always his season total and no longer changes with the filters; with a filter on, a line under the KPIs says what is shown (e.g. open play · saved: 3 shots, 0 goals, xG 0.7). His share of the club's goals moves to the right, under Scored in (34% of FC Barcelona's 53 goals)"
+          ]
+        },
+        {
           "version": "1.80.11",
           "date": "2026-11-30",
           "notes": [
