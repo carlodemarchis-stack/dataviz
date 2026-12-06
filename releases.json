@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-06",
   "apps": [
     {
       "id": "f1",
@@ -8,6 +8,13 @@
       "color": "#00d7b6",
       "url": "https://f1.aguywithascarf.com/",
       "releases": [
+        {
+          "version": "1.15.0",
+          "date": "2026-12-06",
+          "notes": [
+            "New season film at f1.aguywithascarf.com/season.html: the 2026 season as one animated film. The globe flies to each race, the start lights go out, every car's position is drawn lap by lap, then the podium and the championship table update. It stops for the new leader, the drivers' title and the constructors' title, with real engine sound taken from F1's onboard audio"
+          ]
+        },
         {
           "version": "1.14.1",
           "date": "2026-11-29",
