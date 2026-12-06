@@ -9,6 +9,14 @@
       "url": "https://f1.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.16.1",
+          "date": "2026-12-06",
+          "notes": [
+            "The season film's closing card now shows all 23 races on the globe from the start, and the globe just keeps turning, with a faint F1 2026 mark printed on the empty Pacific",
+            "The closing card works like the other stops: the right arrow from Abu Dhabi goes to it, the left arrow goes back, and play / pause stops and restarts the globe"
+          ]
+        },
+        {
           "version": "1.16.0",
           "date": "2026-12-06",
           "notes": [
