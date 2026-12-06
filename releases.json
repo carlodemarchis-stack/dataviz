@@ -9,6 +9,14 @@
       "url": "https://f1.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.16.0",
+          "date": "2026-12-06",
+          "notes": [
+            "New page f1.aguywithascarf.com/season-loop.html: the season in a 45-second loop. The globe replays the races one by one while the counters, the drivers' and constructors' podiums, the points, the wins and the race chips update with it",
+            "In the season film the winners' team radio now runs up to about 20 seconds and stops at the end of a sentence, so the driver is always heard (Hamilton's Barcelona radio used to stop before he spoke)"
+          ]
+        },
+        {
           "version": "1.15.2",
           "date": "2026-12-06",
           "notes": [
