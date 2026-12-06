@@ -9,13 +9,21 @@
       "url": "https://f1.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.16.2",
+          "date": "2026-12-06",
+          "notes": [
+            "The season film opens with a globe beside the title, turning once through all 23 races with each winner, before the starting line-up comes in",
+            "The faint mark on the Pacific is now the official F1 logo, larger, with a larger 2026 below it",
+            "New sound under the opening line-up: one continuous F1 engine revving up through the gears, then the crowd rising as the film moves on to the first race"
+          ]
+        },
+        {
           "version": "1.16.1",
           "date": "2026-12-06",
           "notes": [
             "The season film's closing card now shows all 23 races on the globe from the start, and the globe just keeps turning, with a faint F1 2026 mark printed on the empty Pacific",
             "The closing card works like the other stops: the right arrow from Abu Dhabi goes to it, the left arrow goes back, and play / pause stops and restarts the globe",
-            "Abu Dhabi's race chart in the film now follows the race lap by lap, like every other round",
-            "New sound for the film's opening line-up: a short burst of a real F1 engine as each team's two drivers step up, then the crowd rising as the film moves on to the first race"
+            "Abu Dhabi's race chart in the film now follows the race lap by lap, like every other round"
           ]
         },
         {
