@@ -9,6 +9,14 @@
       "url": "https://f1.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.15.2",
+          "date": "2026-12-06",
+          "notes": [
+            "The season film's closing summary is new: the drivers and the constructors stand on matching 1-2-3 podiums with their points and race wins, and a globe turns between them with every round pinned and labelled with its winner",
+            "On the summary the last counter shows the round the title was decided (R19) instead of the points left"
+          ]
+        },
+        {
           "version": "1.15.1",
           "date": "2026-12-06",
           "notes": [
