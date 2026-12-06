@@ -9,6 +9,14 @@
       "url": "https://f1.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.15.1",
+          "date": "2026-12-06",
+          "notes": [
+            "The season film now runs the whole season: Abu Dhabi is in, with Verstappen's team radio at the flag on the podium, and the closing summary shows the final standings",
+            "Flags in the season film are proper flag images instead of emoji, so they show on every device, Windows included"
+          ]
+        },
+        {
           "version": "1.15.0",
           "date": "2026-12-06",
           "notes": [
