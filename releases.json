@@ -17,7 +17,7 @@
             "Every race result now uses formula1.com's own text: gaps over a minute in seconds (+80.588, not +1:20.588), and +1 lap or +2 laps for lapped cars instead of a time that read as a few seconds behind",
             "The season loop has a Restart button (or the Home key): it goes back to the start and waits paused on the F1 logo, so a recording can begin from the top",
             "The season loop shows the championship as a ranking: the top three drivers side by side, the leader tallest, and the rest of the drivers with points carrying on from their plates in columns of three-letter codes; the globe, larger, in the middle; the top three teams with their cars on the right, right on top of the other scoring teams. Every row slides to its new place after each race",
-            "Under the loop's globe, each race's name and winner appear as the globe lands on it, then the season and its world champion on the closing turn; the winner's plate or row lights up in the standings for a moment"
+            "Under the loop's globe, each race's name and winner appear as the globe lands on it, then the season and its world champion on the closing turn; the winner's plate or row lights up in the standings for a moment; the globe's tags read R2 – ANT"
           ]
         },
         {
