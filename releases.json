@@ -255,6 +255,15 @@
       "url": "https://tennis.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.12.5",
+          "date": "2026-12-23",
+          "notes": [
+            "ATP cards: career highs are refreshed with every ranking (21 were out of date, Zverev's No. 1 among them)",
+            "ATP Finals, Davis Cup and Laver Cup rows are named in full, the Finals title appears in the season's title list, and Finals and Laver Cup matches count in the sets and games totals",
+            "WTA cards: sets and games won and lost are corrected (sets a player lost were counted as won), and the WTA Finals are on the cards of the players who took part, Andreeva's title included"
+          ]
+        },
+        {
           "version": "1.12.4",
           "date": "2026-11-23",
           "notes": [
