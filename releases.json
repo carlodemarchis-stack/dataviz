@@ -2730,6 +2730,13 @@
       "url": "https://nba.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.6.4",
+          "date": "2026-12-27",
+          "notes": [
+            "The Games view of the season always opens on the latest matchday, also after a reload"
+          ]
+        },
+        {
           "version": "1.6.3",
           "date": "2026-12-27",
           "notes": [
