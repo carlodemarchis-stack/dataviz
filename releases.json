@@ -2730,6 +2730,13 @@
       "url": "https://nba.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.6.3",
+          "date": "2026-12-27",
+          "notes": [
+            "The points total under the rank on every player card is bigger and brighter, and so is its label"
+          ]
+        },
+        {
           "version": "1.6.2",
           "date": "2026-10-25",
           "notes": [
