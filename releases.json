@@ -2730,6 +2730,14 @@
       "url": "https://nba.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.6.5",
+          "date": "2026-12-27",
+          "notes": [
+            "The Race view always opens on the latest matchday too, like the Games view",
+            "Wins and losses line up as two right-aligned columns in the Race and Games views"
+          ]
+        },
+        {
           "version": "1.6.4",
           "date": "2026-12-27",
           "notes": [
