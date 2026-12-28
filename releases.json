@@ -255,6 +255,14 @@
       "url": "https://tennis.aguywithascarf.com/",
       "releases": [
         {
+          "version": "1.12.6",
+          "date": "2026-12-28",
+          "notes": [
+            "ATP and WTA cards: the birth city also shows the country's three letters for players born outside the country they represent (Potapova: Saratov, RUS)",
+            "WTA cards: \"N/A\" no longer appears when the birth city is not known"
+          ]
+        },
+        {
           "version": "1.12.5",
           "date": "2026-12-23",
           "notes": [
